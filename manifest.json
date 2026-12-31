@@ -1,0 +1,9 @@
+{
+  "name": "Scientific Calculator — الحاسبة العلمية",
+  "short_name": "Calculator",
+  "description": "آلة حاسبة علمية بتصميم كلاسيكي مشابه لـ fx-991MS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#162030",
+  "theme_color": "#1e2738"
+}
